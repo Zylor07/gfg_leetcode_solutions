@@ -1,6 +1,6 @@
 # 📝 21. Merge Two Sorted Lists (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/merge-two-sorted-lists/)
+🔗 [Problem Link](https://leetcode.com/problems/merge-two-sorted-lists/?envType=problem-list-v2&envId=plakya4j)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Linked List, Recursion
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 44.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
