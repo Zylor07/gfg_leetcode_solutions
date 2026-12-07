@@ -1,6 +1,6 @@
 # 📝 3. Longest Substring Without Repeating Characters (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-substring-without-repeating-characters/?envType=problem-list-v2&envId=plakya4j)
+🔗 [Problem Link](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Hash Table, String, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 46 ms
+- **Memory:** 46.8 MB
 
 ---
 
@@ -17,7 +17,7 @@ Hash Table, String, Sliding Window
 
 Given a string  `s` , find the length of the  **longest**   **substring**  without duplicate characters.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "abcabcbb"
